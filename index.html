@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Book Library</title>
+  
+  </head>
+  <body>
+    <header>
+      <h1>library</h1>
+      <button class="btn-add">Login</button>
+    </header>
+
+    <!-- Centered Add book button -->
+    <button class="btn-add" id="openModal">+ Add book</button>
+
+    <!-- Books -->
+    <div class="library" id="library"></div>
+
+    <!-- Add Book Modal -->
+    <div class="modal" id="modal">
+      <div class="modal-content">
+        <button class="close" id="closeModal">X</button>
+        <input type="text" id="title" placeholder="Title" required />
+        <input type="text" id="author" placeholder="Author" required />
+        <input type="number" id="pages" placeholder="Pages" required />
+        <label  class="check"> <input type="checkbox" id="isRead" /> Have you Read it ?</label>
+        <button id="submitBook">Add Book</button>
+      </div>
+    </div>
+    <footer>
+  <p><i class="fa-solid fa-copyright"></i> 2025 My Book Library. All rights reserved.</p>
+</footer>
+
+<script src="main.js"></script>
+  </body>
+</html>

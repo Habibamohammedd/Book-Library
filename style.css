@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  margin: 0;
+
+  background-image: linear-gradient(
+      rgba(255, 250, 240, 0.9),
+      rgba(245, 222, 179, 0.7)
+    ),
+    url("books.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header */
+header {
+  width: 100%;
+  background: #ffffffec;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+header h1 {
+  margin: 0;
+  font-size: 27px;
+}
+
+/* Buttons */
+button {
+  border: none;
+  padding: 8px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.btn-add {
+  background: #e0e0e0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* Add Book button centered */
+#openModal {
+  margin: 30px 0 20px 0;
+  background: #e0e0e0;
+}
+
+/* Library grid */
+.library {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  width: 100%;
+  max-width: 900px;
+  padding-bottom: 40px;
+}
+
+/* Book cards */
+.book-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  width: 200px;
+  text-align: center;
+}
+.btn-read {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+}
+.read {
+  background: #90ee90;
+}
+.not-read {
+  background: #f08080;
+}
+.btn-remove {
+  background: #ddd;
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.modal-content input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline-color: grey;
+}
+.close {
+  background: #ccc;
+  align-self: flex-end;
+  cursor: pointer;
+  padding: 5px 10px;
+  margin-bottom: 7px;
+}
+#submitBook {
+  padding: 8px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  background-color: #90ee90;
+}
+.check {
+  font-size: 14px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+footer {
+  text-align: center;
+
+  color:black;
+  font-size: 14px;
+
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
